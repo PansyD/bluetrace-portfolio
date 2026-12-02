@@ -1,0 +1,10 @@
+{
+  "nodeVersion": "22.11.0",
+  "installCommand": "npm ci --no-audit --no-fund",
+  "buildCommand": "npm run build",
+  "outputDirectory": "./dist",
+  "headers": [
+    { "source": "/assets/*.mjs", "headers": [{ "key": "Content-Type", "value": "text/javascript; charset=utf-8" }] },
+    { "source": "/assets/pdf/pdf-lib.mjs", "headers": [{ "key": "Content-Type", "value": "text/javascript; charset=utf-8" }] }
+  ]
+}

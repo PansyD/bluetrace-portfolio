@@ -1,0 +1,30 @@
+.checker-card .question+.question,.checker-card .micro-help{margin-top:24px}
+.question-sub legend{font-weight:650;font-size:1.12rem}
+.question .qhelp{color:#505961;font-size:1rem;line-height:1.65;margin:.5rem 0 1.2rem}
+.question .datepair,.question .part-pair{display:grid;gap:.65rem}
+.question .datepair{grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr))}
+.question .part-pair{border:1px solid #d6dce2;border-radius:14px;background:white;padding:1rem;margin-block:.7rem}
+.question .part-pair label,.question .datepair label{font-size:.94rem;font-weight:600;display:grid;gap:.4rem}
+.question input:not([type=radio]):not([type=checkbox]),.question select{display:block;box-sizing:border-box;font:inherit;background:white;color:#19232d;border:1px solid #b7c0c9;border-radius:10px;width:100%;min-height:46px;padding:.6rem .8rem}
+.question .part-pair button,.question .add-part,.micro-help summary{color:#0069ad;font:inherit;cursor:pointer;background:transparent}
+.question .part-pair button,.question .add-part{justify-self:start;border:0;padding:.35rem 0;text-align:start}
+.micro-help{border-top:1px solid #d3d9df;padding-top:1rem}.micro-help summary{font-weight:600}.micro-help p{font-size:1rem;line-height:1.62;margin:.55rem 0 1rem}.micro-help a{color:#0068ad}
+.percent-field{display:grid;gap:1rem}.percent-field label{display:grid;gap:.45rem}.percent-field .percent-unknown{display:flex;gap:.5rem;align-items:center}.percent-field input[type=checkbox]{width:1.15rem;height:1.15rem;accent-color:#0067ad}
+@media print{.ep-panel{display:none!important}}
+
+.question .placement-entry{display:grid;gap:.45rem;max-width:38rem}
+.placement-entry input{min-width:0}
+.placement-modes{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-top:.75rem}
+.placement-link{color:#0069ad;min-height:44px;padding:.25rem 0;text-align:start}
+.placement-boundary{margin-top:.65rem;color:#364652}
+.placement-boundary[hidden]{display:none}
+.activity-sections{display:grid;gap:1.25rem;margin-bottom:1.25rem}
+.activity-options{min-width:0;margin:0;padding:0;border:0}
+.activity-options legend{margin-bottom:.55rem;color:#42505b;font-size:.95rem;font-weight:650}
+.activity-options .choice{font-size:1rem;font-weight:550;min-height:44px;padding:.55rem .75rem;gap:.65rem}
+@media(min-width:1000px){.activity-options .choices{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.document-progress{display:grid;gap:.6rem}
+.document-progress label{display:grid;grid-template-columns:minmax(0,1fr) minmax(8rem,32%);align-items:center;gap:1rem;padding:.85rem 1rem;border:1px solid #d7dce2;border-radius:12px;background:#fff}
+.document-progress select{width:100%;margin:0}
+@media(max-width:600px){.document-progress label{grid-template-columns:minmax(0,1fr);gap:.4rem}}

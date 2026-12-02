@@ -1,0 +1,19 @@
+{
+  "name": "bluetrace-ppwr-checker",
+  "version": "42.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone static export of the BlueTrace PPWR Checker, release V42",
+  "engines": { "node": ">=22.11.0 <25" },
+  "packageManager": "npm@10.9.0",
+  "scripts": {
+    "dev": "node scripts/serve.mjs site",
+    "build": "node scripts/build.mjs",
+    "prestart": "npm run build",
+    "start": "node scripts/serve.mjs dist",
+    "pretest": "npm run build",
+    "test": "node --test",
+    "verify:release": "node scripts/verify-release.mjs",
+    "check:http": "node scripts/check-http.mjs"
+  }
+}
